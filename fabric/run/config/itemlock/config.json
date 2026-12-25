@@ -1,0 +1,55 @@
+{
+  "general": {
+    "enabled": true,
+    "globalLocks": true,
+    "playerLocks": true,
+    "preferClientGui": true
+  },
+  "permissions": {
+    "adminBypass": true,
+    "bypassLevel": 2,
+    "managerLevel": 3,
+    "moderatorLevel": 2,
+    "usePermissionNodes": true
+  },
+  "enforcement": {
+    "blockPickup": true,
+    "blockCrafting": true,
+    "blockTransfer": true,
+    "blockDrop": true,
+    "blockUse": true,
+    "blockEquip": true,
+    "blockAttack": true,
+    "blockMine": true,
+    "checkInventory": true,
+    "checkEnderChest": true,
+    "checkContainers": true,
+    "moddedInventories": true,
+    "scanNestedContainers": true,
+    "fallbackScanIntervalTicks": 20
+  },
+  "confiscation": {
+    "mode": "SECURE",
+    "maxStoredStacksPerPlayer": 512,
+    "autoDestroyAfterDays": 0,
+    "logging": true,
+    "allowRestore": true,
+    "allowClaim": true,
+    "claimNotice": true,
+    "overflowAction": "DROP"
+  },
+  "notifications": {
+    "players": true,
+    "administrators": true,
+    "cooldownSeconds": 5
+  },
+  "advanced": {
+    "tags": true,
+    "modWide": true,
+    "temporary": true,
+    "conditional": true,
+    "dimensionSpecific": true,
+    "variants": true,
+    "groups": true
+  }
+}

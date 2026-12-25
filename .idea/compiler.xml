@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel target="21" />
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="ItemLock.common" options="-AoutRefMapFile=C:\Modding\ItemLock\common\build\classes\java\main\itemlock-common-1.21.1-common-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Modding\ItemLock\common\build\loom-cache\mixin-map-loom.mappings.1_21_1.layered+hash.40359-v2.main.tiny -AinMapFileNamedIntermediary=C:\Users\Gaming\.gradle\caches\fabric-loom\1.21.1\loom.mappings.1_21_1.layered+hash.40359-v2\mappings.tiny" />
+      <module name="ItemLock.common.main" options="-AoutRefMapFile=C:\Modding\ItemLock\common\build\classes\java\main\itemlock-common-1.21.1-common-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Modding\ItemLock\common\build\loom-cache\mixin-map-loom.mappings.1_21_1.layered+hash.40359-v2.main.tiny -AinMapFileNamedIntermediary=C:\Users\Gaming\.gradle\caches\fabric-loom\1.21.1\loom.mappings.1_21_1.layered+hash.40359-v2\mappings.tiny" />
+      <module name="ItemLock.common.test" options="-AoutRefMapFile=C:\Modding\ItemLock\common\build\classes\java\test\test-itemlock-common-1.21.1-common-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Modding\ItemLock\common\build\loom-cache\mixin-map-loom.mappings.1_21_1.layered+hash.40359-v2.test.tiny -AinMapFileNamedIntermediary=C:\Users\Gaming\.gradle\caches\fabric-loom\1.21.1\loom.mappings.1_21_1.layered+hash.40359-v2\mappings.tiny" />
+      <module name="ItemLock.fabric" options="-AoutRefMapFile=C:\Modding\ItemLock\fabric\build\classes\java\main\itemlock-fabric-1.21.1-fabric-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Modding\ItemLock\fabric\build\loom-cache\mixin-map-loom.mappings.1_21_1.layered+hash.40359-v2.main.tiny -AinMapFileNamedIntermediary=C:\Users\Gaming\.gradle\caches\fabric-loom\1.21.1\loom.mappings.1_21_1.layered+hash.40359-v2\mappings.tiny" />
+      <module name="ItemLock.fabric.main" options="-AoutRefMapFile=C:\Modding\ItemLock\fabric\build\classes\java\main\itemlock-fabric-1.21.1-fabric-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Modding\ItemLock\fabric\build\loom-cache\mixin-map-loom.mappings.1_21_1.layered+hash.40359-v2.main.tiny -AinMapFileNamedIntermediary=C:\Users\Gaming\.gradle\caches\fabric-loom\1.21.1\loom.mappings.1_21_1.layered+hash.40359-v2\mappings.tiny" />
+      <module name="ItemLock.fabric.test" options="-AoutRefMapFile=C:\Modding\ItemLock\fabric\build\classes\java\test\test-itemlock-fabric-1.21.1-fabric-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=C:\Modding\ItemLock\fabric\build\loom-cache\mixin-map-loom.mappings.1_21_1.layered+hash.40359-v2.test.tiny -AinMapFileNamedIntermediary=C:\Users\Gaming\.gradle\caches\fabric-loom\1.21.1\loom.mappings.1_21_1.layered+hash.40359-v2\mappings.tiny" />
+    </option>
+  </component>
+</project>
